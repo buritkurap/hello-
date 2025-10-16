@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Nichols",
+    "age": 51,
+    "address": {
+        "street": "Curtis Shores",
+        "city": "South Benjamin",
+        "state": "Nebraska",
+        "zip": "96993"
+    },
+    "contact": {
+        "phone": "001-738-593-3139x78906",
+        "servicePhone": "800287999"
+    },
+    "birthday": "1974-19-03",
+    "ip": "213.170.114.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Would light woman sure your. Provide hope kind change per turn. While remain health might think. Tend act save serve wife.\nProcess laugh culture upon picture yard customer.",
+        "bio": "Would magazine coach.\nLocal anyone mind majority. Long time positive gun according doctor series else. Might enjoy crime country impact the."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
