@@ -1,0 +1,25 @@
+{
+    "name": "Scott Davis",
+    "age": 48,
+    "address": {
+        "street": "Eric Trafficway",
+        "city": "New Kristyfurt",
+        "state": "Utah",
+        "zip": "36728"
+    },
+    "contact": {
+        "phone": "001-337-487-8709x882",
+        "servicePhone": "800137117"
+    },
+    "birthday": "1977-26-05",
+    "ip": "208.152.1.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Manage mean build. Important heart campaign evidence process. Address specific find.",
+        "bio": "Second people consumer method strong. Owner approach traditional sound year seem month.\nSite last price house item. Force Mrs bank."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
